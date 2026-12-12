@@ -1,8 +1,6 @@
 # Share Hosted — Obsidian plugin
 
-![Downloads](https://raw.githubusercontent.com/yut0takagi/obsidian-share-hosted/main/.github/stats/badge.svg)
-
-![Download history](https://raw.githubusercontent.com/yut0takagi/obsidian-share-hosted/main/.github/stats/downloads.svg)
+> **Discontinued (December 2026).** The hosted service behind this plugin has been shut down, so signing in and sharing no longer work, and the plugin is no longer in Obsidian's community plugin list. If you have it installed, you can uninstall it. The code stays here for reference.
 
 Share Obsidian notes with three audience modes (Org / Allowlist / Public). **No Cloudflare setup required** — just sign in with your email.
 
